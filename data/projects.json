@@ -1,0 +1,285 @@
+[
+  {
+    "id": "resume-space",
+    "title": "ResumeSpace",
+    "description": "Build professional resumes with complete privacy. Your data never leaves your browser.",
+    "category": "Website Development",
+    "domain": "Web Dev",
+    "difficulty": "Advanced",
+    "date": "2025-10-15",
+    "stack": ["TypeScript", "HTML", "CSS", "JavaScript", "React"],
+    "links": {
+      "live": "https://www.resume-builder.space/",
+      "video": "https://youtu.be/2SzDcSlD3Cg"
+    },
+    "status": "active",
+    "featured": true,
+    "thumbnail": "/projects/resume-space.png"
+  },
+  {
+    "id": "docu-split",
+    "title": "DocuSplit",
+    "description": "DocuSplit helps HR teams, school admins, and educators automatically split multi-page PDF documents into personalized, named PDFs — in seconds. Upload your PDF, add a list of names, and download a ZIP of perfectly matched files.",
+    "category": "Website Development",
+    "domain": "Web Dev",
+    "difficulty": "Intermediate",
+    "date": "2025-05-10",
+    "stack": ["Python", "Streamlit"],
+    "links": {
+      "live": "https://doc2pdfsplitter.streamlit.app/",
+      "video": "https://youtu.be/lKcZ3MCwqUc"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/docu-split.png"
+  },
+  {
+    "id": "intel-global-impact",
+    "title": "Intel — Global Impact Fest",
+    "description": "Accident in MMS often occur due to delayed human response or oversight. By implementing an AI-powered camera vision system, activities can be continuously monitored and machines can be auto-stopped in real-time upon detecting potential hazards. This proactive approach can significantly reduce accidents, prevent injuries and ensure workplace safety.",
+    "category": "Model Development",
+    "domain": "AI",
+    "difficulty": "Advanced",
+    "date": "2025-09-09",
+    "stack": ["3D modelling", "AI/ML", "Pathfinding", "Unity", "Python"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/Intel-Internship-Final-Project-python",
+      "video": "https://youtu.be/1Ib96i8-1AY"
+    },
+    "status": "active",
+    "featured": true,
+    "thumbnail": "/projects/intel-global-impact.png"
+  },
+  {
+    "id": "graymatter",
+    "title": "GrayMatter",
+    "description": "GrayMatter is a lightweight, AI-powered study assistant that helps students learn smarter — with personalized study plans, quizzes, mind maps, and an intelligent chatbot... and it runs offline!",
+    "category": "AI/ML",
+    "domain": "AI",
+    "difficulty": "Advanced",
+    "date": "2025-04-19",
+    "stack": ["Python", "RAG"],
+    "links": {
+      "video": "https://youtu.be/XNu9ywhsd8c"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/graymatter.png"
+  },
+  {
+    "id": "linkedin-sentiment-analysis",
+    "title": "LinkedIn Sentiment Analysis Platform",
+    "description": "This is a Flask-based web application that performs real-time sentiment analysis on tweets, text, and web content. The application leverages the transformers library for sentiment analysis and uses Selenium for web scraping.",
+    "category": "Website Development",
+    "domain": "AI",
+    "difficulty": "Advanced",
+    "date": "2025-01-19",
+    "stack": ["Python", "Flask", "NLP", "Web Scraping"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/sentiment_analysis_platform",
+      "video": "https://youtu.be/MRhXm7maprA"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/linkedin-sentiment-analysis.png"
+  },
+  {
+    "id": "pong-assembly",
+    "title": "Pong Game in Assembly",
+    "description": "This project is a classic Pong game implemented in assembly language. The aim was to challenge myself by diving deep into low-level programming and understanding the intricacies of hardware interactions.",
+    "category": "Classic Arcade",
+    "domain": "Game Dev",
+    "difficulty": "Advanced",
+    "date": "2024-11-09",
+    "stack": ["Assembly Language"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/PONG-Game-Assembly",
+      "video": "https://www.youtube.com/watch?v=B1JLMqeY6RM"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/pong-assembly.png"
+  },
+  {
+    "id": "tower-defense-vampire",
+    "title": "Tower Defense — Vampire Survival",
+    "description": "A unique tower defense game that combines strategic base building with intense vampire survival-style combat loops!",
+    "category": "Strategy",
+    "domain": "Game Dev",
+    "difficulty": "Intermediate",
+    "date": "2025-08-03",
+    "stack": ["Pygame", "Python"],
+    "links": {
+      "live": "https://codercaptainred.itch.io/tower-defense-vampire-survival"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/tower-defense-vampire.png"
+  },
+  {
+    "id": "survive-for-10-sec",
+    "title": "survivefor10sec",
+    "description": "Created a game where you have to survive for 10 sec at each level, used AI/pathfinding for enemy.",
+    "category": "Survival",
+    "domain": "Game Dev",
+    "difficulty": "Intermediate",
+    "date": "2024-04-30",
+    "stack": ["Unity", "C#", "AI Pathfinding"],
+    "links": {
+      "live": "https://codercaptainred.itch.io/survivefor10sec"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/survive-for-10-sec.png"
+  },
+  {
+    "id": "prahavati-hackathon",
+    "title": "Prahavati — Smart India Hackathon",
+    "description": "A simulation project that optimizes traffic signal timings using reinforcement learning.",
+    "category": "Reinforcement Learning",
+    "domain": "AI",
+    "difficulty": "Advanced",
+    "date": "2024-11-09",
+    "stack": ["Python", "Reinforcement Learning"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/Smart-Traffic-Control--phase-one",
+      "video": "https://www.youtube.com/watch?v=eP2X-dVapPs"
+    },
+    "status": "active",
+    "featured": false,
+    "thumbnail": "/projects/prahavati-hackathon.png"
+  },
+  {
+    "id": "pathfinding-visualizer",
+    "title": "Pathfinding Algorithm Visualizer",
+    "description": "This project is a web-based visualization tool that demonstrates five common pathfinding algorithms: Depth-First Search (DFS), Breadth-First Search (BFS), Greedy Best-First Search, Jump Point Search (JPS), and A*.",
+    "category": "Educational",
+    "domain": "Web Dev",
+    "difficulty": "Intermediate",
+    "date": "2025-03-16",
+    "stack": ["JavaScript", "Algorithms", "Visualization"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/search-algo-visv",
+      "live": "https://anshkumartripathi.github.io/search-algo-visv/"
+    },
+    "status": "active",
+    "featured": true,
+    "thumbnail": "/projects/pathfinding-visualizer.png"
+  },
+  {
+    "id": "satkarma-leo-booklet",
+    "title": "Satkarma LEO Club Booklet",
+    "description": "Me with my team built the club booklet showcasing the club activities we did, and hosted that booklet on github pages so everyone can access.",
+    "category": "Content Creation",
+    "domain": "Web Dev",
+    "difficulty": "Beginner",
+    "date": "2024-11-23",
+    "stack": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    "links": {
+      "live": "https://anshkumartripathi.github.io/satkarma-leo-booklet/#home"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/satkarma-leo-booklet.png"
+  },
+  {
+    "id": "human-pose-estimation",
+    "title": "Human Pose Estimation Web App",
+    "description": "A web-based application that performs human pose estimation on uploaded images using machine learning techniques, specifically leveraging the OpenPose model with OpenCV in a Streamlit environment.",
+    "category": "AI/ML",
+    "domain": "AI",
+    "difficulty": "Intermediate",
+    "date": "2025-01-12",
+    "stack": ["Python", "OpenCV", "Streamlit", "OpenPose"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/AICTE-Internship-Dec-Jan-Techsaksham"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/human-pose-estimation.png"
+  },
+  {
+    "id": "glowing-snake",
+    "title": "Glowing Snake",
+    "description": "Used post processing in a simple snake game, (Early stage of learning coding)",
+    "category": "Classic Games",
+    "domain": "Game Dev",
+    "difficulty": "Beginner",
+    "date": "2024-04-30",
+    "stack": ["Unity", "C#", "Post Processing"],
+    "links": {
+      "live": "https://codercaptainred.itch.io/glowing-snake",
+      "video": "https://www.youtube.com/watch?v=TZOjmDsoV1A"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/glowing-snake.png"
+  },
+  {
+    "id": "step-wisely",
+    "title": "Step Wisely!!",
+    "description": "a 2D platformer game, my first game.",
+    "category": "Platformer",
+    "domain": "Game Dev",
+    "difficulty": "Beginner",
+    "date": "2023-04-15",
+    "stack": ["Unity", "C#", "2D Game Development"],
+    "links": {
+      "live": "https://codercaptainred.itch.io/step-wisely"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/step-wisely.png"
+  },
+  {
+    "id": "shortest-path-map",
+    "title": "Shortest-Path-on-Map",
+    "description": "Finds the shortest path to traverse a set of coordinates on a map.",
+    "category": "Algorithms",
+    "domain": "Web Dev",
+    "difficulty": "Intermediate",
+    "date": "2025-03-08",
+    "stack": ["JavaScript", "Algorithms"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/Shortest-Path-on-Map",
+      "live": "https://anshkumartripathi.github.io/Shortest-Path-on-Map/"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/shortest-path-map.png"
+  },
+  {
+    "id": "iot-aviation-presentation",
+    "title": "IoT Presentation — Aviation",
+    "description": "Create a web version of presentation on 'IoT in aviation', where i created on website hosted on GitHub pages. Additionally i created a simulation of how radar sees aircraft, this was an interactive simulation so people can understand how time critical is the situation.",
+    "category": "Educational",
+    "domain": "Maker",
+    "difficulty": "Intermediate",
+    "date": "2025-04-02",
+    "stack": ["HTML", "CSS", "JavaScript", "IoT"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/Aviation-IoT-Presentation",
+      "live": "https://anshkumartripathi.github.io/Aviation-IoT-Presentation/index.html"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/iot-aviation-presentation.png"
+  },
+  {
+    "id": "skill-match",
+    "title": "SkillMatch",
+    "description": "The web app that's here to vibe with your skills and hook you up with the perfect job recommendations.",
+    "category": "Website Development",
+    "domain": "Web Dev",
+    "difficulty": "Beginner",
+    "date": "2025-03-14",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "links": {
+      "code": "https://github.com/AnshKumarTripathi/skill-match",
+      "live": "https://anshkumartripathi.github.io/skill-match/"
+    },
+    "status": "archived",
+    "featured": false,
+    "thumbnail": "/projects/skill-match.png"
+  }
+]
