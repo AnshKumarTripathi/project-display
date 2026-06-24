@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProjectThumbnail } from "@/components/ProjectThumbnail";
 import { DOMAIN_COLORS } from "@/lib/domain-colors";
+import { getProjectLinkEntries } from "@/lib/project-links";
 import { getAllProjectSlugs, getProjectBySlug } from "@/lib/projects";
 
 interface ProjectPageProps {
@@ -37,11 +38,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   if (!project) notFound();
 
   const colors = DOMAIN_COLORS[project.domain];
-  const linkEntries = [
-    { key: "live", label: "Live demo", href: project.links.live },
-    { key: "code", label: "Source code", href: project.links.code },
-    { key: "video", label: "Watch video", href: project.links.video },
-  ].filter((entry) => Boolean(entry.href));
+  const linkEntries = getProjectLinkEntries(project.links);
 
   return (
     <div className="min-h-full">

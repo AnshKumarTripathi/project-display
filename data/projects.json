@@ -1,5 +1,31 @@
 [
   {
+    "id": "doc-suite",
+    "title": "Doc Suite",
+    "description": "Doc Suite is a web-based AI document automation hub that bundles 20 PDF and document tools into one searchable platform. Built for students, researchers, and professionals — sign in with Google, use free daily credits, and run every workflow in the browser. Privacy-first by design: documents are processed in real time and not stored on the server.",
+    "category": "AI Document Automation",
+    "domain": "Web Dev",
+    "difficulty": "Advanced",
+    "date": "2026-06-01",
+    "stack": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "DaisyUI",
+      "MongoDB",
+      "NextAuth",
+      "Google Gemini",
+      "Vercel"
+    ],
+    "links": {
+      "live": "https://productivty-tool.vercel.app/",
+      "productHunt": "https://www.producthunt.com/products/doc-suite?launch=doc-suite"
+    },
+    "status": "active",
+    "featured": true,
+    "thumbnail": "/projects/docusuite.png"
+  },
+  {
     "id": "resume-space",
     "title": "ResumeSpace",
     "description": "Build professional resumes with complete privacy. Your data never leaves your browser.",

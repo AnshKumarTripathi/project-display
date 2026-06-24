@@ -8,6 +8,7 @@ export interface ProjectLinks {
   live?: string;
   code?: string;
   video?: string;
+  productHunt?: string;
 }
 
 export interface Project {

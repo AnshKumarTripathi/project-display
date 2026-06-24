@@ -20,6 +20,7 @@ const STEM_ALIASES: Record<string, string[]> = {
   "glowing-snake": ["glowing-snake", "glowingsnake"],
   "skill-match": ["skill-match", "skillmatch"],
   "docu-split": ["docu-split", "docusplit"],
+  "doc-suite": ["docusuite", "doc-suite", "docsuite"],
   "resume-space": ["resume-space", "resumespace"],
   "graymatter": ["graymatter", "gray-matter"],
   "pong-assembly": ["pong-assembly", "pong"],

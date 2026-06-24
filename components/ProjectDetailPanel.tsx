@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { DOMAIN_COLORS } from "@/lib/domain-colors";
+import { getProjectLinkEntries } from "@/lib/project-links";
 import type { Project } from "@/lib/types/project";
 import { ProjectThumbnail } from "./ProjectThumbnail";
 
@@ -37,11 +38,7 @@ export function ProjectDetailPanel({ project, onClose }: ProjectDetailPanelProps
   if (!project) return null;
 
   const colors = DOMAIN_COLORS[project.domain];
-  const linkEntries = [
-    { key: "live", label: "Live demo", href: project.links.live },
-    { key: "code", label: "Source code", href: project.links.code },
-    { key: "video", label: "Watch video", href: project.links.video },
-  ].filter((entry) => Boolean(entry.href));
+  const linkEntries = getProjectLinkEntries(project.links);
 
   return (
     <>

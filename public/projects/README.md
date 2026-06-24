@@ -4,6 +4,7 @@ Add one image per project in this folder. Filenames do **not** need to match the
 
 Examples that work:
 
+- `docusuite.png` (maps to `doc-suite`)
 - `resume-space.png` (exact id)
 - `tower-defence.png` (maps to `tower-defense-vampire`)
 - `satkarma.png` (maps to `satkarma-leo-booklet`)
