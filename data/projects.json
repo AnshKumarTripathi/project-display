@@ -1,8 +1,31 @@
 [
   {
+    "id": "accred-portal",
+    "title": "AccredPortal",
+    "description": "AccredPortal provides a formal, secure channel for professionals and organizations to submit accreditation applications — with a live preview of your printed credential as you apply.",
+    "category": "Accreditation Portal",
+    "domain": "Web Dev",
+    "difficulty": "Advanced",
+    "date": "2026-05-01",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Vercel"
+    ],
+    "links": {
+      "live": "https://accredets.vercel.app/"
+    },
+    "status": "active",
+    "featured": true,
+    "thumbnail": "/projects/accresds.png"
+  },
+  {
     "id": "doc-suite",
     "title": "Doc Suite",
-    "description": "Doc Suite is a web-based AI document automation hub that bundles 20 PDF and document tools into one searchable platform. Built for students, researchers, and professionals — sign in with Google, use free daily credits, and run every workflow in the browser. Privacy-first by design: documents are processed in real time and not stored on the server.",
+    "description": "Built Doc Suite, a full-stack AI document automation hub with 20 tools to summarize PDFs, generate quizzes, analyze patterns, and plan schedules — privacy-first with Google sign-in and no server-side storage.",
     "category": "AI Document Automation",
     "domain": "Web Dev",
     "difficulty": "Advanced",
@@ -10,6 +33,7 @@
     "stack": [
       "Next.js",
       "React",
+      "TypeScript",
       "Tailwind CSS",
       "DaisyUI",
       "MongoDB",
@@ -19,11 +43,12 @@
     ],
     "links": {
       "live": "https://productivty-tool.vercel.app/",
+      "video": "https://youtu.be/YLxE7m1ZJDE",
       "productHunt": "https://www.producthunt.com/products/doc-suite?launch=doc-suite"
     },
     "status": "active",
     "featured": true,
-    "thumbnail": "/projects/docusuite.png"
+    "thumbnail": "/projects/productivity-tool.png"
   },
   {
     "id": "resume-space",
