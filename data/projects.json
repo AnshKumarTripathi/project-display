@@ -1,5 +1,28 @@
 [
   {
+    "id": "project-hunter",
+    "title": "Project Hunter",
+    "description": "Turn your real-life training into a leveling system. Project Hunter helps you build consistency with a rank assessment, daily quests, progression stats, and a dashboard for fitness, discipline, and self-development. Sign in with Google, finish your onboarding, and start your first quest loop.",
+    "category": "Gamified Training",
+    "domain": "Web Dev",
+    "difficulty": "Advanced",
+    "date": "2026-07-01",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Vercel"
+    ],
+    "links": {
+      "live": "https://project-hunter-zeta.vercel.app/"
+    },
+    "status": "active",
+    "featured": true,
+    "thumbnail": "/projects/project-hunter.png"
+  },
+  {
     "id": "accred-portal",
     "title": "AccredPortal",
     "description": "AccredPortal provides a formal, secure channel for professionals and organizations to submit accreditation applications — with a live preview of your printed credential as you apply.",
