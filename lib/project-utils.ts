@@ -5,5 +5,5 @@ export function filterProjectsByDomain(
   filter: DomainFilter,
 ): Project[] {
   if (filter === "All") return projectList;
-  return projectList.filter((project) => project.domain === filter);
+  return projectList.filter((project) => project.domains.includes(filter));
 }

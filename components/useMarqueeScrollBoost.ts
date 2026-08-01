@@ -8,12 +8,18 @@ const DECAY_RATE = 0.96;
 const DECAY_IDLE_MS = 180;
 const SMOOTHING = 0.14;
 
-export function useMarqueeScrollBoost(): RefObject<number> {
+export function useMarqueeScrollBoost(enabled = true): RefObject<number> {
   const speedRef = useRef(1);
   const targetRef = useRef(1);
   const lastWheelRef = useRef(0);
 
   useEffect(() => {
+    if (!enabled) {
+      speedRef.current = 1;
+      targetRef.current = 1;
+      return;
+    }
+
     let frameId = 0;
 
     function tick() {
@@ -47,7 +53,7 @@ export function useMarqueeScrollBoost(): RefObject<number> {
       window.cancelAnimationFrame(frameId);
       window.removeEventListener("wheel", onWheel);
     };
-  }, []);
+  }, [enabled]);
 
   return speedRef;
 }

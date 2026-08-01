@@ -1,13 +1,16 @@
 "use client";
 
-import { DOMAIN_COLORS } from "@/lib/domain-colors";
 import type { Project } from "@/lib/types/project";
+import {
+  ProjectContextBadges,
+  ProjectDomainBadges,
+} from "./ProjectBadges";
 import { ProjectThumbnail } from "./ProjectThumbnail";
 
 interface ProjectCardProps {
   project: Project;
   onSelect?: (project: Project) => void;
-  variant?: "marquee" | "compact" | "column";
+  variant?: "marquee" | "compact" | "column" | "grid";
   priority?: boolean;
 }
 
@@ -17,15 +20,17 @@ export function ProjectCard({
   variant = "marquee",
   priority = false,
 }: ProjectCardProps) {
-  const colors = DOMAIN_COLORS[project.domain];
   const isCompact = variant === "compact";
   const isColumn = variant === "column";
+  const isGrid = variant === "grid";
 
-  const widthClass = isColumn
-    ? "mx-auto w-full min-w-[340px] max-w-[490px]"
-    : isCompact
-      ? "w-[280px]"
-      : "w-[min(85vw,320px)] md:w-[320px]";
+  const widthClass = isGrid
+    ? "w-full"
+    : isColumn
+      ? "mx-auto w-full min-w-[340px] max-w-[490px]"
+      : isCompact
+        ? "w-[280px]"
+        : "w-[min(85vw,320px)] md:w-[320px]";
 
   return (
     <button
@@ -39,29 +44,24 @@ export function ProjectCard({
         className="aspect-[16/10] w-full"
         priority={priority}
         sizes={
-          isColumn ? "490px" : isCompact ? "280px" : "(max-width: 768px) 85vw, 320px"
+          isGrid
+            ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+            : isColumn
+              ? "490px"
+              : isCompact
+                ? "280px"
+                : "(max-width: 768px) 85vw, 320px"
         }
       />
       <div className="flex flex-1 flex-col gap-2 p-4">
         <div className="flex items-start justify-between gap-2">
-          <h3
-            className={`font-[family-name:var(--font-fraunces)] font-semibold leading-snug text-foreground ${
-              isColumn ? "text-lg" : "text-lg"
-            }`}
-          >
+          <h3 className="font-[family-name:var(--font-fraunces)] text-lg font-semibold leading-snug text-foreground">
             {project.title}
           </h3>
-          <span
-            className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide ${colors.text} bg-gradient-to-r ${colors.gradient}`}
-          >
-            {project.domain}
-          </span>
+          <ProjectDomainBadges domains={project.domains} />
         </div>
-        <p
-          className={`line-clamp-2 leading-relaxed text-muted ${
-            isColumn ? "text-sm" : "text-sm"
-          }`}
-        >
+        <ProjectContextBadges project={project} />
+        <p className="line-clamp-2 text-sm leading-relaxed text-muted">
           {project.description}
         </p>
         <div className="mt-auto flex flex-wrap gap-1.5 pt-1">

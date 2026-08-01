@@ -2,9 +2,12 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { DOMAIN_COLORS } from "@/lib/domain-colors";
 import { getProjectLinkEntries } from "@/lib/project-links";
 import type { Project } from "@/lib/types/project";
+import {
+  ProjectContextBadges,
+  ProjectDomainBadges,
+} from "./ProjectBadges";
 import { ProjectThumbnail } from "./ProjectThumbnail";
 
 interface ProjectDetailPanelProps {
@@ -37,7 +40,6 @@ export function ProjectDetailPanel({ project, onClose }: ProjectDetailPanelProps
 
   if (!project) return null;
 
-  const colors = DOMAIN_COLORS[project.domain];
   const linkEntries = getProjectLinkEntries(project.links);
 
   return (
@@ -55,17 +57,13 @@ export function ProjectDetailPanel({ project, onClose }: ProjectDetailPanelProps
         aria-labelledby="project-panel-title"
         className="panel-enter fixed inset-x-0 bottom-0 z-[110] flex max-h-[90vh] flex-col overflow-hidden rounded-t-2xl border border-border bg-surface shadow-2xl md:inset-x-auto md:inset-y-0 md:right-0 md:max-h-none md:w-full md:max-w-xl md:rounded-none md:rounded-l-2xl"
       >
-        <div className="flex items-center justify-between border-b border-border px-5 py-4">
-          <span
-            className={`rounded-full px-2.5 py-1 text-xs font-medium ${colors.text} bg-gradient-to-r ${colors.gradient}`}
-          >
-            {project.domain}
-          </span>
+        <div className="flex items-center justify-between gap-3 border-b border-border px-5 py-4">
+          <ProjectDomainBadges domains={project.domains} size="md" />
           <button
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted transition-colors hover:bg-background hover:text-foreground"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border text-muted transition-colors hover:bg-background hover:text-foreground"
             aria-label="Close panel"
           >
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -95,6 +93,9 @@ export function ProjectDetailPanel({ project, onClose }: ProjectDetailPanelProps
                   year: "numeric",
                 })}
               </p>
+              <div className="mt-3">
+                <ProjectContextBadges project={project} size="md" />
+              </div>
             </div>
 
             <p className="text-sm leading-relaxed text-foreground/90">

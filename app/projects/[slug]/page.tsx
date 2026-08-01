@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import {
+  ProjectContextBadges,
+  ProjectDomainBadges,
+} from "@/components/ProjectBadges";
 import { ProjectThumbnail } from "@/components/ProjectThumbnail";
-import { DOMAIN_COLORS } from "@/lib/domain-colors";
 import { getProjectLinkEntries } from "@/lib/project-links";
 import { getAllProjectSlugs, getProjectBySlug } from "@/lib/projects";
 
@@ -37,24 +40,19 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
   if (!project) notFound();
 
-  const colors = DOMAIN_COLORS[project.domain];
   const linkEntries = getProjectLinkEntries(project.links);
 
   return (
     <div className="min-h-full">
       <header className="border-b border-border bg-surface/60">
-        <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-6">
+        <div className="mx-auto flex max-w-4xl items-center justify-between gap-4 px-6 py-6">
           <Link
             href="/"
-            className="text-sm font-medium text-accent transition-colors hover:underline"
+            className="shrink-0 text-sm font-medium text-accent transition-colors hover:underline"
           >
             ← Back to all projects
           </Link>
-          <span
-            className={`rounded-full px-2.5 py-1 text-xs font-medium ${colors.text} bg-gradient-to-r ${colors.gradient}`}
-          >
-            {project.domain}
-          </span>
+          <ProjectDomainBadges domains={project.domains} size="md" />
         </div>
       </header>
 
@@ -80,6 +78,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               <h1 className="mt-2 font-[family-name:var(--font-fraunces)] text-3xl font-semibold text-foreground md:text-4xl">
                 {project.title}
               </h1>
+              <div className="mt-3">
+                <ProjectContextBadges project={project} size="md" />
+              </div>
             </div>
 
             <p className="text-base leading-relaxed text-foreground/90">

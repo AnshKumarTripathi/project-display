@@ -1,8 +1,13 @@
-import { getAllProjects } from "@/lib/projects";
+import type { Project } from "@/lib/types/project";
 
-export function FooterFloating() {
-  const projects = getAllProjects();
-  const domains = [...new Set(projects.map((project) => project.domain))];
+interface FooterFloatingProps {
+  projects: Project[];
+}
+
+export function FooterFloating({ projects }: FooterFloatingProps) {
+  const domains = [
+    ...new Set(projects.flatMap((project) => project.domains)),
+  ];
   const tickerLabel = domains.join("  ·  ");
 
   return (

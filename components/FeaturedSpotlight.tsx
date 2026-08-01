@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { Project } from "@/lib/types/project";
+import { ProjectContextBadges } from "./ProjectBadges";
 import { ProjectThumbnail } from "./ProjectThumbnail";
 
 interface FeaturedSpotlightProps {
@@ -42,11 +43,12 @@ export function FeaturedSpotlight({ projects, onSelect }: FeaturedSpotlightProps
                 sizes="(max-width: 768px) 100vw, 400px"
               />
               <div className="flex flex-1 flex-col gap-3 p-5">
-                <div className="flex items-center gap-2 text-xs text-muted">
-                  <span>{project.domain}</span>
+                <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
+                  <span>{project.domains.join(" · ")}</span>
                   <span aria-hidden>·</span>
                   <span>{project.difficulty}</span>
                 </div>
+                <ProjectContextBadges project={project} />
                 <h3 className="font-[family-name:var(--font-fraunces)] text-xl font-semibold text-foreground">
                   {project.title}
                 </h3>

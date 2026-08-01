@@ -1,3 +1,6 @@
+"use client";
+
+import type { LayoutMode } from "@/lib/layout-mode";
 import { siteConfig } from "@/lib/site-config";
 
 function IconGitHub() {
@@ -21,10 +24,20 @@ export const socialLinks = [
   { href: siteConfig.links.linkedin, label: "LinkedIn", icon: IconLinkedIn },
 ];
 
-export function NavbarFloating() {
+interface NavbarFloatingProps {
+  layoutMode: LayoutMode;
+  onLayoutModeChange: (mode: LayoutMode) => void;
+}
+
+export function NavbarFloating({
+  layoutMode,
+  onLayoutModeChange,
+}: NavbarFloatingProps) {
+  const isSimple = layoutMode === "simple";
+
   return (
     <header className="pointer-events-none fixed inset-x-0 top-4 z-40 flex justify-center px-4">
-      <div className="glass-panel pointer-events-auto flex items-center gap-4 rounded-2xl px-4 py-2 md:gap-6 md:px-5 md:py-2.5">
+      <div className="glass-panel pointer-events-auto flex items-center gap-3 rounded-2xl px-3 py-2 md:gap-5 md:px-5 md:py-2.5">
         <p className="text-xs font-medium tracking-wide text-muted md:text-sm">
           <span className="text-foreground/80">{siteConfig.name}</span>
           <span className="mx-2 text-border">·</span>
@@ -32,8 +45,22 @@ export function NavbarFloating() {
         </p>
         <nav
           aria-label="Site navigation"
-          className="flex items-center gap-3 border-l border-border/60 pl-4"
+          className="flex items-center gap-2 border-l border-border/60 pl-3 md:gap-3 md:pl-4"
         >
+          <button
+            type="button"
+            onClick={() =>
+              onLayoutModeChange(isSimple ? "motion" : "simple")
+            }
+            aria-pressed={isSimple}
+            className={`rounded-xl px-2.5 py-1.5 text-xs font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:px-3 md:text-sm ${
+              isSimple
+                ? "bg-accent text-white shadow-sm"
+                : "text-muted hover:bg-white/60 hover:text-foreground"
+            }`}
+          >
+            {isSimple ? "Motion layout" : "Simple layout"}
+          </button>
           <a
             href={siteConfig.links.portfolio}
             target="_blank"

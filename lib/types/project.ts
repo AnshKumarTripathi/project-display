@@ -1,4 +1,13 @@
-export type ProjectDomain = "Web Dev" | "AI" | "Game Dev" | "Maker";
+export type ProjectDomain =
+  | "Web Dev"
+  | "AI"
+  | "Game Dev"
+  | "Maker"
+  | "Mobile Development";
+
+export type ProjectOwnership = "Personal" | "Client";
+
+export type ProjectBuild = "Self-coded" | "AI-assisted";
 
 export type ProjectStatus = "active" | "archived";
 
@@ -16,7 +25,9 @@ export interface Project {
   title: string;
   description: string;
   category: string;
-  domain: ProjectDomain;
+  domains: ProjectDomain[];
+  ownership: ProjectOwnership[];
+  build: ProjectBuild;
   difficulty: ProjectDifficulty;
   date: string;
   stack: string[];
@@ -34,4 +45,9 @@ export const DOMAIN_FILTERS: DomainFilter[] = [
   "AI",
   "Game Dev",
   "Maker",
+  "Mobile Development",
 ];
+
+export function getPrimaryDomain(project: Project): ProjectDomain {
+  return project.domains[0] ?? "Web Dev";
+}

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { getPrimaryDomain } from "@/lib/types/project";
 import { DOMAIN_COLORS } from "@/lib/domain-colors";
 import type { Project } from "@/lib/types/project";
 
@@ -27,7 +28,7 @@ export function ProjectThumbnail({
   sizes = "(max-width: 768px) 85vw, 320px",
 }: ProjectThumbnailProps) {
   const [hasError, setHasError] = useState(false);
-  const colors = DOMAIN_COLORS[project.domain];
+  const colors = DOMAIN_COLORS[getPrimaryDomain(project)];
 
   if (hasError || !project.thumbnail) {
     return (
@@ -40,10 +41,6 @@ export function ProjectThumbnail({
         >
           {getInitials(project.title)}
         </span>
-        <div
-          className="absolute inset-y-0 left-0 w-1"
-          style={{ backgroundColor: colors.stripe }}
-        />
       </div>
     );
   }
@@ -58,10 +55,6 @@ export function ProjectThumbnail({
         sizes={sizes}
         priority={priority}
         onError={() => setHasError(true)}
-      />
-      <div
-        className="absolute inset-y-0 left-0 w-1"
-        style={{ backgroundColor: colors.stripe }}
       />
     </div>
   );
